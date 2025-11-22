@@ -1,0 +1,11 @@
+selenium
+pytest
+webdriver-manager
+pytest-html
+pytest-xdist
+openpyxl
+requests
+faker
+pyyaml
+openpyxl
+pandas

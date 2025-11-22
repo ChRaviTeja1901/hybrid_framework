@@ -1,0 +1,20 @@
+[
+    {
+        "name_on_card": "Stephanie Collins",
+        "card_number": "4728347518366834",
+        "expiry_date": "09/31",
+        "cvc": "703"
+    },
+    {
+        "name_on_card": "William Parker",
+        "card_number": "4859634659762496",
+        "expiry_date": "08/29",
+        "cvc": "544"
+    },
+    {
+        "name_on_card": "Pamela Anderson",
+        "card_number": "4398919221158325",
+        "expiry_date": "03/27",
+        "cvc": "967"
+    }
+]

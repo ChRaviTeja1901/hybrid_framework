@@ -1,0 +1,60 @@
+Hi Raviteja,
+
+As per last evulation - you need to further pratice on xpath creation for different types of objects and learn for debugging the test cases.
+
+
+As part of next process, we would like you to demonstrate your learning skills by creating a Pytest-based test automation framework and implementing a few test cases using the framework.
+
+Please find the detailed requirements below:
+
+Objective:
+Develop a modular, scalable, and maintainable Pytest framework following industry best practices and implement a few sample test cases using it.
+
+Framework Guidelines:
+Framework Structure should follow standard design patterns:
+
+tests/ – Contains your test cases.
+
+pages/ – Page Object Model.
+
+utils/ – Common utility files (e.g., read data, logging, screenshot handling).
+
+config/ – Configuration files (JSON, YAML, INI etc.).
+
+reports/ – Html Output results and screenshots.
+
+conftest.py – For fixture management.
+
+Data Handling:
+
+Use either Excel or JSON to read test data.
+
+
+Test Execution & Reporting:
+
+Integrate HTML reporting (pytest-html or any reporting plugin of your choice).
+
+On test failure, capture screenshots (for UI tests).
+
+
+Other Instructions:
+
+Clear README file on how to set up and run the tests.
+
+Use fixtures for setup/teardown.
+
+Utility method should parse and feed test data dynamically.
+
+Maintain clean code and reusable methods/utilities.
+
+Add comments wherever necessary to improve readability.
+
+Logs should be written to log files – create a logger object.
+
+Setup Jenkins job for automation runs.
+
+Refer the attached excel sheet for test cases[UI and API] and automate using https://automationexercise.com/login this website.
+
+We are expecting framework completion and all the test cases automation by 9th April, all the test cases shoud run from jenkins.
+
+Please let me know if any doubts in above requirement, feel free to connect with me.

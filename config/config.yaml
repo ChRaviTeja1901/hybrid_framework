@@ -1,0 +1,3 @@
+base_url: "https://automationexercise.com/"
+base_api_url: "https://reqres.in"
+headers: {"Content-Type": "application/json"}
